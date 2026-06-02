@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en" class="h-full">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A-TECH Computer Education</title>
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+    <script src="/_sdk/element_sdk.js"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&amp;family=Noto+Sans+Devanagari:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            height: 100%;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+        }
+
+        .hindi {
+            font-family: 'Noto Sans Devanagari', 'Outfit', sans-serif;
+        }
+
+        .nav-link {
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: currentColor;
+            transition: width 0.3s;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .section {
+            min-height: 100%;
+            padding: 80px 24px 40px;
+        }
+
+        .card-hover {
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .fade-in {
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #0f766e, #0ea5e9);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .scroll-smooth {
+            scroll-behavior: smooth;
+        }
+    </style>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+    </style>
+    <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+    <script src="/_sdk/telemetry_sdk.js"></script>
+</head>
+
+<body class="h-full overflow-auto scroll-smooth" style="background-color: #0f172a; color: #e2e8f0;"><!-- Navigation -->
+    <nav id="main-nav" style="background: rgba(15,23,42,0.95); backdrop-filter: blur(10px);"
+        class="fixed top-0 left-0 w-full z-50 border-b border-teal-900/50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div style="background: linear-gradient(135deg, #0f766e, #0ea5e9);"
+                    class="w-10 h-10 rounded-lg flex items-center justify-center font-black text-white text-sm">
+                    A
+                </div><span id="nav-title" class="font-bold text-lg text-white">A-TECH</span>
+            </div>
+            <div class="hidden md:flex gap-8"><a href="#home"
+                    class="nav-link text-teal-300 hover:text-teal-100 font-medium">Home</a> <a href="#about"
+                    class="nav-link text-teal-300 hover:text-teal-100 font-medium">About</a> <a href="#courses"
+                    class="nav-link text-teal-300 hover:text-teal-100 font-medium">Courses</a> <a href="#projects"
+                    class="nav-link text-teal-300 hover:text-teal-100 font-medium">Project</a> <a href="#contact"
+                    class="nav-link text-teal-300 hover:text-teal-100 font-medium">Contact</a>
+            </div><button id="mobile-menu-btn" class="md:hidden text-teal-300"> <i data-lucide="menu"
+                    class="w-6 h-6"></i> </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 flex flex-col gap-3"><a href="#home"
+                class="text-teal-300 py-2 border-b border-teal-900/30">Home</a> <a href="#about"
+                class="text-teal-300 py-2 border-b border-teal-900/30">About</a> <a href="#courses"
+                class="text-teal-300 py-2 border-b border-teal-900/30">Courses</a> <a href="#projects"
+                class="text-teal-300 py-2 border-b border-teal-900/30">Project</a> <a href="#contact"
+                class="text-teal-300 py-2">Contact</a>
+        </div>
+    </nav><!-- Hero Section -->
+    <section id="home" class="section flex items-center justify-center relative overflow-hidden"
+        style="background: linear-gradient(135deg, #0f172a 0%, #064e3b 50%, #0f172a 100%);">
+        <div class="absolute inset-0 opacity-10"
+            style="background-image: radial-gradient(circle at 20% 50%, #0ea5e9 1px, transparent 1px), radial-gradient(circle at 80% 20%, #0f766e 1px, transparent 1px); background-size: 60px 60px;">
+        </div>
+        <div class="text-center max-w-4xl mx-auto relative z-10 fade-in">
+            <h1 class="text-5xl md:text-7xl font-black mb-4 text-white leading-tight">A-TECH</h1>
+            <h2 class="text-3xl md:text-5xl font-bold mb-2 gradient-text">COMPUTER</h2>
+            <h2 class="text-3xl md:text-5xl font-bold mb-8 gradient-text">EDUCATION</h2>
+            <p id="hero-tagline" class="text-xl md:text-2xl text-teal-200 mb-10 font-light">Empowering your future with
+                Digital Skills.</p><a href="#about" style="background: linear-gradient(135deg, #0f766e, #0ea5e9);"
+                class="inline-block px-8 py-4 rounded-full text-white font-semibold text-lg hover:opacity-90 transition-opacity">Read
+                More</a>
+            <div class="mt-16 text-teal-400 text-sm">
+                <p>Presented By: <span class="text-white font-medium">Ajit Kumar</span></p>
+                <p id="hero-contact" class="mt-1">Contact: 9798609868</p>
+            </div>
+        </div>
+    </section><!-- About / Introduction -->
+    <section id="about" class="section" style="background: #0f172a;">
+        <div class="max-w-5xl mx-auto fade-in">
+            <h2 class="text-4xl font-bold text-center text-white mb-12">Introduction</h2>
+            <div class="bg-teal-900/20 border border-teal-800/40 rounded-2xl p-8 md:p-12 mb-12">
+                <p class="hindi text-lg leading-relaxed text-teal-100 mb-6">आज के डिजिटल दौर में सिर्फ कंप्यूटर चलाना
+                    काफी नहीं, उसका मास्टर बनना जरूरी है। A-TECH में हम आपको सिर्फ कोर्स नहीं सिखाते, बल्कि आपके career
+                    और personality एक नई पहचान देते हैं। हमारा विजन है हर स्टूडेंट को SMART A.I और आधुनिक तकनीक के साथ
+                    आगे बढ़ाना।</p>
+                <p class="text-2xl text-center italic text-teal-300 font-light">"Learn with Passion, Lead with Vision."
+                </p>
+            </div><!-- Mission -->
+            <div
+                class="bg-gradient-to-br from-teal-900/30 to-sky-900/30 border border-teal-700/30 rounded-2xl p-8 md:p-12">
+                <h3 class="text-3xl font-bold text-white mb-4 text-center">A-TECH MISSION</h3>
+                <p class="text-teal-300 text-center mb-6 font-medium">Goals That Drive Organizational Excellence</p>
+                <p class="hindi text-lg text-teal-100 leading-relaxed text-center">"हमारा मिशन सिर्फ कंप्यूटर की शिक्षा
+                    देना नहीं, बल्की हर युवा को आत्मविश्वास (confidence) और आधुनिक कौशल (Modern skills) से सज्जित करना
+                    है, ताकि वो बदलती दुनिया में अपनी एक अलग पहचान बना सकें।"</p>
+                <p class="text-center mt-6 text-teal-400">Founder: <span class="text-white font-semibold">Ajit
+                        Kumar</span></p>
+            </div>
+        </div>
+    </section><!-- Personality Development -->
+    <section class="section" style="background: linear-gradient(180deg, #0f172a, #042f2e);">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl font-bold text-center text-white mb-3">Personality Development</h2>
+            <p class="text-center text-teal-300 italic mb-12">"Where Character Meets Confidence."</p>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="card-hover bg-teal-900/30 border border-teal-700/30 rounded-xl p-6">
+                    <div class="text-3xl mb-3">
+                        🧠
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2">1. Personal Mastery</h4>
+                    <p class="text-teal-200">Confidence, Motivation, Will Power</p>
+                </div>
+                <div class="card-hover bg-teal-900/30 border border-teal-700/30 rounded-xl p-6">
+                    <div class="text-3xl mb-3">
+                        🗣️
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2">2. Communication</h4>
+                    <p class="text-teal-200">Interview Facing, Public Speaking</p>
+                </div>
+                <div class="card-hover bg-teal-900/30 border border-teal-700/30 rounded-xl p-6">
+                    <div class="text-3xl mb-3">
+                        🎯
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2">3. Success Habits</h4>
+                    <p class="text-teal-200">Time Management, Goal Setting</p>
+                </div>
+                <div class="card-hover bg-teal-900/30 border border-teal-700/30 rounded-xl p-6">
+                    <div class="text-3xl mb-3">
+                        💚
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2">4. Mental Health</h4>
+                    <p class="text-teal-200">Stress Management, Happiness</p>
+                </div>
+            </div>
+        </div>
+    </section><!-- Courses Section -->
+    <section id="courses" class="section" style="background: #0f172a;">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center text-white mb-3">OUR COURSES</h2>
+            <p class="text-center text-teal-300 italic mb-12">"Where Technology Meets Excellence."</p>
+            <!-- IT Smart Plus -->
+            <div class="bg-gradient-to-br from-sky-900/30 to-teal-900/30 border border-sky-700/30 rounded-2xl p-8 mb-8">
+                <h3 class="text-2xl font-bold text-sky-300 mb-6">IT SMART PLUS</h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="text-lg font-semibold text-white mb-4">Syllabus</h4>
+                        <ul class="space-y-2 text-teal-100">
+                            <li>✅ Fundamentals of Computer</li>
+                            <li>✅ Operating System (Windows 10/11)</li>
+                            <li>✅ MS Office Tools (Word, Excel, PPT)</li>
+                            <li>✅ Internet &amp; Professional Email</li>
+                            <li>✅ Web Development: HTML, XHTML &amp; XML</li>
+                            <li>✅ Styling &amp; Interaction: CSS &amp; JavaScript</li>
+                            <li>✅ Backend Development: ASP &amp; PHP</li>
+                            <li>✅ Real-Time Project Work</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold text-white mb-4">Benefits</h4>
+                        <ul class="space-y-2 text-teal-100 text-sm">
+                            <li>⚡ Free Study Material: 8 Books (Computer &amp; PD-CS)</li>
+                            <li>⚡ Smart Admission: Instant Net Admission Process</li>
+                            <li>⚡ GST Invoicing: Proper Receiving with GST</li>
+                            <li>⚡ Student Comfort: Flexible Center Choice &amp; Lab Faculty</li>
+                            <li>⚡ Quality Training: Expert Teacher Support &amp; Regular Classes</li>
+                            <li>⚡ Holistic Growth: Integrated PD &amp; CS Classes</li>
+                            <li>⚡ Sponsorship: Special Sponsor Benefits</li>
+                            <li>⚡ Global Certification: ISO, UKAS &amp; QMS Certified</li>
+                            <li>⚡ Future Planning: Professional Career Counseling</li>
+                        </ul>
+                        <div class="mt-4 p-3 bg-yellow-500/20 border border-yellow-500/40 rounded-lg">
+                            <p class="text-yellow-300 font-semibold">🎁 SPECIAL OFFER: Enroll now and get an APLL
+                                Branded Bag!</p>
+                        </div>
+                    </div>
+                </div>
+            </div><!-- Smart Commerce -->
+            <div
+                class="bg-gradient-to-br from-emerald-900/30 to-teal-900/30 border border-emerald-700/30 rounded-2xl p-8 mb-8">
+                <h3 class="text-2xl font-bold text-emerald-300 mb-2">SMART COMMERCE</h3>
+                <p class="text-teal-400 text-sm mb-6">Duration: 4 Months | 96 Hours | Presented by APLL</p>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="text-lg font-semibold text-white mb-4">Syllabus</h4>
+                        <ul class="space-y-2 text-teal-100">
+                            <li>✅ Fundamental of Computer</li>
+                            <li>✅ Operating System Windows 10</li>
+                            <li>✅ MS Office Tools</li>
+                            <li>✅ Internet &amp; Email</li>
+                            <li>✅ Business Accounting</li>
+                            <li>✅ PF &amp; ESI</li>
+                            <li>✅ Tally Prime</li>
+                            <li>✅ Project</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold text-white mb-4">Benefits</h4>
+                        <ul class="space-y-2 text-teal-100 text-sm">
+                            <li>⚡ Free Study Material: 2 Books (Computer &amp; PD-CS)</li>
+                            <li>⚡ Smart Admission: Instant Net Admission Process</li>
+                            <li>⚡ GST Invoicing: Proper Receiving with GST</li>
+                            <li>⚡ Student Comfort: Flexible Center Choice &amp; Lab Faculty</li>
+                            <li>⚡ Quality Training: Expert Teacher Support</li>
+                            <li>⚡ Integrated PD &amp; CS Classes</li>
+                            <li>⚡ Special Sponsor Benefits for Students</li>
+                            <li>⚡ Global Certification: ISO, UKAS &amp; QMS Certified</li>
+                            <li>⚡ Professional Career Counseling</li>
+                            <li>⚡ APLL Branded 🎒 Bag</li>
+                        </ul>
+                    </div>
+                </div>
+            </div><!-- DCA -->
+            <div
+                class="bg-gradient-to-br from-violet-900/30 to-teal-900/30 border border-violet-700/30 rounded-2xl p-8 mb-8">
+                <h3 class="text-2xl font-bold text-violet-300 mb-2">DCA: Diploma in Computer Application</h3>
+                <p class="text-teal-400 text-sm mb-6">Duration: 6 Months | 100% Practical Training</p>
+                <p class="text-teal-200 italic mb-6">"One Diploma, Endless Career Opportunities!"</p>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="text-lg font-semibold text-white mb-4">Syllabus</h4>
+                        <ul class="space-y-2 text-teal-100">
+                            <li>✅ Basics: Computer &amp; Windows Operating</li>
+                            <li>✅ MS Office: Word, Excel &amp; PowerPoint</li>
+                            <li>✅ Digital: Internet, Email &amp; Online Forms</li>
+                            <li>✅ Govt Services: Aadhar, PAN &amp; CSC Work</li>
+                            <li>✅ Design: Photoshop &amp; Graphic Design</li>
+                            <li>✅ Accounts: Tally Prime with GST</li>
+                            <li>✅ Exam: Project Work &amp; Viva</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold text-white mb-4">Features</h4>
+                        <ul class="space-y-2 text-teal-100">
+                            <li>✨ Latest Software Versions</li>
+                            <li>✨ Flexible Batch Timings</li>
+                            <li>✨ Industry Recognized Certificate</li>
+                            <li>✨ E-Notebook in Regional Language</li>
+                            <li>✨ Expert Teacher Support</li>
+                            <li>✨ PD &amp; CS Classes</li>
+                        </ul>
+                    </div>
+                </div>
+            </div><!-- ADCA -->
+            <div class="bg-gradient-to-br from-rose-900/30 to-teal-900/30 border border-rose-700/30 rounded-2xl p-8">
+                <h3 class="text-2xl font-bold text-rose-300 mb-2">ADCA: Advance Diploma in Computer Application</h3>
+                <p class="text-teal-400 text-sm mb-6">100% Practical Training | Industry Recognized Certificate</p>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="text-lg font-semibold text-white mb-4">Syllabus</h4>
+                        <ul class="space-y-2 text-teal-100">
+                            <li><span class="text-rose-300 font-medium">Computer Basics:</span> Fundamental of Computer,
+                                OS Windows-10</li>
+                            <li><span class="text-rose-300 font-medium">Office Automation:</span> MS Office Tools,
+                                Typing (Hindi &amp; English)</li>
+                            <li><span class="text-rose-300 font-medium">Digital Skills:</span> Internet &amp; Emails
+                            </li>
+                            <li><span class="text-rose-300 font-medium">Financial Accounting:</span> Tally Prime + GST
+                            </li>
+                            <li><span class="text-rose-300 font-medium">Graphic Designing:</span> Photoshop, CorelDraw
+                            </li>
+                            <li><span class="text-rose-300 font-medium">Web Designing:</span> HTML &amp; CSS</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold text-white mb-4">Features</h4>
+                        <ul class="space-y-2 text-teal-100">
+                            <li>✨ Latest Software Versions</li>
+                            <li>✨ Flexible Batch Timings</li>
+                            <li>✨ Industry Recognized Certificate</li>
+                            <li>✨ E-Notebook in Regional Language</li>
+                            <li>✨ Expert Teacher Support</li>
+                            <li>✨ PD &amp; CS Classes</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section><!-- Projects -->
+    <section id="projects" class="section" style="background: linear-gradient(180deg, #042f2e, #0f172a);">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Projects</h2>
+            <p class="text-teal-200 text-lg mb-8">Students work on real-time projects as part of their training, gaining
+                hands-on experience with industry-relevant tools and technologies.</p>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="card-hover bg-teal-900/30 border border-teal-700/30 rounded-xl p-6">
+                    <div class="text-3xl mb-3">
+                        🌐
+                    </div>
+                    <h4 class="font-bold text-white">Web Development</h4>
+                    <p class="text-teal-300 text-sm mt-2">HTML, CSS, JS Projects</p>
+                </div>
+                <div class="card-hover bg-teal-900/30 border border-teal-700/30 rounded-xl p-6">
+                    <div class="text-3xl mb-3">
+                        📊
+                    </div>
+                    <h4 class="font-bold text-white">Business Accounting</h4>
+                    <p class="text-teal-300 text-sm mt-2">Tally Prime &amp; GST</p>
+                </div>
+                <div class="card-hover bg-teal-900/30 border border-teal-700/30 rounded-xl p-6">
+                    <div class="text-3xl mb-3">
+                        🎨
+                    </div>
+                    <h4 class="font-bold text-white">Graphic Design</h4>
+                    <p class="text-teal-300 text-sm mt-2">Photoshop &amp; CorelDraw</p>
+                </div>
+            </div>
+        </div>
+    </section><!-- Contact -->
+    <section id="contact" class="section" style="background: #0f172a;">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold text-white mb-8">Contact Us</h2>
+            <div class="bg-teal-900/20 border border-teal-800/40 rounded-2xl p-8 md:p-12">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="text-left">
+                        <h3 class="text-xl font-bold text-white mb-4">Get in Touch</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3"><i data-lucide="user"
+                                    class="w-5 h-5 text-teal-400"></i> <span class="text-teal-100">Ajit Kumar
+                                    (Director)</span>
+                            </div>
+                            <div class="flex items-center gap-3"><i data-lucide="phone"
+                                    class="w-5 h-5 text-teal-400"></i> <span id="contact-phone"
+                                    class="text-teal-100">9798609868</span>
+                            </div>
+                            <div class="flex items-center gap-3"><i data-lucide="mail"
+                                    class="w-5 h-5 text-teal-400"></i> <span
+                                    class="text-teal-100 break-all">atechcomputereducation5@gmail.com</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-left">
+                        <h3 class="text-xl font-bold text-white mb-4">A-TECH Computer Education</h3>
+                        <p class="text-teal-200 mb-4">Empowering students with modern digital skills, personality
+                            development, and career-focused training.</p>
+                        <div class="flex gap-2 flex-wrap"><span
+                                class="px-3 py-1 bg-teal-800/50 rounded-full text-xs text-teal-200">ISO Certified</span>
+                            <span class="px-3 py-1 bg-teal-800/50 rounded-full text-xs text-teal-200">UKAS</span> <span
+                                class="px-3 py-1 bg-teal-800/50 rounded-full text-xs text-teal-200">QMS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section><!-- Thank You / Footer -->
+    <footer class="py-16 text-center" style="background: linear-gradient(135deg, #064e3b, #0f172a);">
+        <h2 class="text-3xl font-bold text-white mb-2">Thank You</h2>
+        <p class="text-teal-300 mb-6">for your attention</p>
+        <p class="text-teal-400 text-sm">Director &amp; Presented By: <span class="text-white">Ajit Kumar</span></p>
+        <p class="text-teal-400 text-sm mt-1">A-TECH COMPUTER EDUCATION</p>
+        <p id="footer-contact" class="text-teal-400 text-sm mt-1">Contact: 9798609868</p>
+    </footer>
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        document.querySelectorAll('#mobile-menu a').forEach(a => {
+            a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden'));
+        });
+
+        // Element SDK
+        const defaultConfig = {
+            site_title: 'A-TECH',
+            hero_tagline: 'Empowering your future with Digital Skills.',
+            contact_number: '9798609868',
+            background_color: '#0f172a',
+            surface_color: '#134e4a',
+            text_color: '#e2e8f0',
+            primary_action_color: '#0f766e',
+            secondary_action_color: '#0ea5e9',
+            font_family: 'Outfit',
+            font_size: 16
+        };
+
+        function applyConfig(config) {
+            const c = { ...defaultConfig, ...config };
+            document.getElementById('nav-title').textContent = c.site_title;
+            document.getElementById('hero-tagline').textContent = c.hero_tagline;
+            document.getElementById('hero-contact').textContent = 'Contact: ' + c.contact_number;
+            document.getElementById('contact-phone').textContent = c.contact_number;
+            document.getElementById('footer-contact').textContent = 'Contact: ' + c.contact_number;
+            document.body.style.fontFamily = `${c.font_family}, Outfit, sans-serif`;
+            document.body.style.fontSize = c.font_size + 'px';
+        }
+
+        window.elementSdk.init({
+            defaultConfig,
+            onConfigChange: async (config) => applyConfig(config),
+            mapToCapabilities: (config) => ({
+                recolorables: [
+                    { get: () => config.background_color || defaultConfig.background_color, set: (v) => { config.background_color = v; window.elementSdk.setConfig({ background_color: v }); } },
+                    { get: () => config.surface_color || defaultConfig.surface_color, set: (v) => { config.surface_color = v; window.elementSdk.setConfig({ surface_color: v }); } },
+                    { get: () => config.text_color || defaultConfig.text_color, set: (v) => { config.text_color = v; window.elementSdk.setConfig({ text_color: v }); } },
+                    { get: () => config.primary_action_color || defaultConfig.primary_action_color, set: (v) => { config.primary_action_color = v; window.elementSdk.setConfig({ primary_action_color: v }); } },
+                    { get: () => config.secondary_action_color || defaultConfig.secondary_action_color, set: (v) => { config.secondary_action_color = v; window.elementSdk.setConfig({ secondary_action_color: v }); } }
+                ],
+                borderables: [],
+                fontEditable: { get: () => config.font_family || defaultConfig.font_family, set: (v) => { config.font_family = v; window.elementSdk.setConfig({ font_family: v }); } },
+                fontSizeable: { get: () => config.font_size || defaultConfig.font_size, set: (v) => { config.font_size = v; window.elementSdk.setConfig({ font_size: v }); } }
+            }),
+            mapToEditPanelValues: (config) => new Map([
+                ['site_title', config.site_title || defaultConfig.site_title],
+                ['hero_tagline', config.hero_tagline || defaultConfig.hero_tagline],
+                ['contact_number', config.contact_number || defaultConfig.contact_number]
+            ])
+        });
+
+        lucide.createIcons();
+    </script>
+    <script>(function () { function c() { var b = a.contentDocument || a.contentWindow.document; if (b) { var d = b.createElement('script'); d.innerHTML = "window.__CF$cv$params={r:'a053fe4c887cabf2',t:'MTc4MDM3NzQ2Mw=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);"; b.getElementsByTagName('head')[0].appendChild(d) } } if (document.body) { var a = document.createElement('iframe'); a.height = 1; a.width = 1; a.style.position = 'absolute'; a.style.top = 0; a.style.left = 0; a.style.border = 'none'; a.style.visibility = 'hidden'; document.body.appendChild(a); if ('loading' !== document.readyState) c(); else if (window.addEventListener) document.addEventListener('DOMContentLoaded', c); else { var e = document.onreadystatechange || function () { }; document.onreadystatechange = function (b) { e(b); 'loading' !== document.readyState && (document.onreadystatechange = e, c()) } } } })();</script>
+</body>
+
+</html>
